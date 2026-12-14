@@ -7,7 +7,8 @@ role and database that every exercise connects to.
 
 ## Run the setup script
 
-From the workspace terminal, run:
+From the repository root, `/workspace/cd0628-Data-Persistance-with-Hibernate-and-JPA-exercises` in the
+Udacity workspace, run:
 
 ```
 bash setup/setup-postgres.sh
@@ -28,7 +29,7 @@ can connect without additional configuration.
 ## Verifying the setup
 
 ```
-psql -U banking -d banking -c "SELECT 1;"
+psql -h localhost -U banking -d banking -c "SELECT 1;"
 ```
 
 You should see `1` returned with no errors. If you get a connection
