@@ -11,11 +11,10 @@ the trade-offs are concrete, not abstract.
 ## Before You Start
 
 This exercise connects to a PostgreSQL database named `banking` as the
-`banking` user. If you haven't run the one-time workspace setup script
-yet, run it from the repository root:
+`banking` user. Each time you start the workspace, run the setup script:
 
 ```
-bash setup/setup-postgres.sh
+bash /workspace/cd0628-Data-Persistance-with-Hibernate-and-JPA-exercises/setup/setup-postgres.sh
 ```
 
 The script is idempotent and safe to re-run. See `setup/SETUP.md` at

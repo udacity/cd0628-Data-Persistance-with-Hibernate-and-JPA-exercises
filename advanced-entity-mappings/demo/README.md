@@ -16,10 +16,10 @@ A small restaurant menu domain demonstrating three advanced mapping features:
 
 ## How to run
 
-Uses the `banking` Postgres database provisioned in the Udacity workspace. First-time setup creates the role and database:
+Uses the `banking` Postgres database in the Udacity workspace. Each time the workspace starts, the setup script creates the role and database:
 
 ```
-bash /workspace/setup/setup-postgres.sh
+bash /workspace/cd0628-Data-Persistance-with-Hibernate-and-JPA-exercises/setup/setup-postgres.sh
 ```
 
 Then compile and run. Schema is auto-created via `hibernate.hbm2ddl.auto=update`.
